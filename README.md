@@ -30,9 +30,9 @@ the Monday after, and both are listed at the top of each report.
 | [2026-01-18](sermons/2026-01-18/report.md) | News From the Front | Josh | Ephesians 6:21–24 |
 | [2026-02-01](sermons/2026-02-01/report.md) | Go Therefore, to Norman and Make Disciples | Not named in the recording | Matthew 28:18–20 |
 | [2026-02-08](sermons/2026-02-08/report.md) | Fellowship with the Word of Life | Todd | 1 John 1:1–4 |
-| 2026-02-15 | _(report pending)_ | | |
-| 2026-02-22 | _(report pending)_ | | |
-| 2026-03-01 | _(report pending)_ | | |
+| [2026-02-15](sermons/2026-02-15/report.md) | Fellowship in the Light | Pastor Todd | 1 John 1:5–2:2 |
+| [2026-02-22](sermons/2026-02-22/report.md) | How Do You Know That You Know Christ? | Dusty | 1 John 2:3–11 |
+| [2026-03-01](sermons/2026-03-01/report.md) | Overcoming the World in the Love of Christ | Pastor Todd | 1 John 2:12–17 |
 | 2026-03-08 | _(report pending)_ | | |
 | 2026-03-15 | _(report pending)_ | | |
 | 2026-03-22 | _(report pending)_ | | |
