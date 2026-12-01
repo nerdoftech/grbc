@@ -3,14 +3,12 @@
 | | |
 |---|---|
 | **Date** | Lord's Day, March 1, 2026 (YouTube upload Mar 2) |
-| **Preacher** | Pastor Todd (named in the opening prayer, and refers to himself as "Pastor Todd" at 32:47) |
+| **Preacher** | Todd (named in the opening prayer, refers to himself as "Pastor Todd" at 32:47; confirmed by voice) |
 | **Text** | 1 John 2:12–17 |
 | **Series** | The Letters of John, sermon 4 |
 | **Type** | Expository |
 | **Video** | <https://www.youtube.com/watch?v=H83a_bfKpuQ> |
 | **Transcript** | [transcript.md](transcript.md) · [transcript.srt](transcript.srt) |
-
-> **Transcript notes.** The first words ("Scripture, Christ, gospel …") are Whisper's prompt text, not speech. From about 26:00 Whisper split the audio into one-word sentences, and the transcript stops at about 52:00 in a repetition loop, so the end of the sermon and the rest of the service are missing.
 
 ## Summary
 
@@ -54,7 +52,13 @@ After the hard "tests" of light and darkness, John pauses to give believers stro
   - *pride of life*.
   - These are not in competition with the good things God created. Work, material goods and recreation become "worldly" when made into idols or hoarded. John Owen: "Having living affections for dying things is foolish."
 - **The conclusion (v. 17):** the world is passing away. Satan was defeated at the cross, though he still rages "in this final age." The way of the wicked will perish (Ps 1:6). The wicked prospering is temporary (Ps 36, the recent call to worship).
-- Live not merely as sojourners but "as American pilgrims who came to take a wild land … and to build for our Lord His kingdom," by the Lord's power. Make disciples; desire a better, heavenly country (Heb 11:16). *(Transcript ends here.)*
+- Live not merely as sojourners but "as American pilgrims who came to take a wild land … and to build for our Lord His kingdom," by the Lord's power. Make disciples; desire a better, heavenly country (Heb 11:16).
+
+*Conclusion* (51:08)
+- *Fathers, model maturity.* Even if you came to the Lord late, you have the Scriptures, men who will walk alongside you, and "shepherd school," so that young men see maturity and young women "know what to look for."
+- *Young men, you are called to war*: "Not to fight Iran, not to fight China, but … powers and principalities": war on sin, calling coworkers and family out of darkness. "Sin will have no dominion in my home … in my business."
+- *Children, know the Father* through Scripture, and don't forsake your parents' hard-won teaching.
+- "Take heart; I have overcome the world" (John 16:33).
 
 ## Key applications
 
@@ -110,5 +114,8 @@ After the hard "tests" of light and darkness, John pauses to give believers stro
 | Genesis 2:15 | Adam to work and keep the garden | 47:51 |
 | Psalm 1:6 | The way of the wicked will perish | 49:52 |
 | Psalm 36 | The wicked's apparent prosperity | 49:52 |
-| Matthew 28:19 | Make disciples of all nations | 51:53 |
-| Hebrews 11:13–16 | Pilgrims desiring a better, heavenly country | 51:53 |
+| Matthew 28:19 | Make disciples of all nations | 51:08 |
+| Ephesians 6:12 | Not against flesh and blood, but powers and principalities | 53:01 |
+| Romans 6:14 | Sin will have no dominion | 53:01 |
+| Proverbs 1:8 | Don't forsake your parents' teaching (alluded) | 53:01 |
+| Hebrews 11:13–16 | Pilgrims desiring a better, heavenly country | 51:08 |

@@ -3,14 +3,12 @@
 | | |
 |---|---|
 | **Date** | Lord's Day, March 29, 2026: Palm Sunday |
-| **Preacher** | Todd (named in the opening prayer, and addresses himself as "Todd" at 10:00 and 39:11) |
+| **Preacher** | Todd (named in the opening prayer, addresses himself as "Todd" at 10:00 and 39:11; confirmed by voice) |
 | **Text** | 1 John 4:1–6 |
 | **Series** | The Letters of John, sermon 8 |
 | **Type** | Expository |
 | **Video** | <https://www.youtube.com/watch?v=lxCAF97w4dM> |
 | **Transcript** | [transcript.md](transcript.md) · [transcript.srt](transcript.srt) |
-
-> **⚠ Incomplete transcript.** Whisper lost about 19:30–31:40 (most of point 1, including the first three marks of a false prophet) and stopped at about 50:00 in a repetition loop, so the end of the sermon and the rest of the service are missing. **Re-transcribe this file with the fixed loop**, then rebuild this report.
 
 ## Summary
 
@@ -42,12 +40,20 @@ On Palm Sunday, the preacher sets the text beside the crowd that sang "Hosanna" 
   - *Spirits are active* (2:18–25): antichrists have gone out, either proto-Gnostics (Jesus only *appeared* in the flesh, because the flesh is evil) or Judaizers (Jesus was a man made special, but not God). Both are antichrist.
   - *The spirit of antichrist centers on these false prophets*, whom the church rightly drove out.
   - *Believers are in danger*: not of losing salvation, but of being deceived and made ineffective, weak and powerless. "This is for all of us," not only pastors, missionaries or seminary graduates.
-- Thomas Goodwin is quoted (the quotation is lost in the transcript). The greatest danger in the American church is often not open opposition (at the abortion mills or in street evangelism) but deception from within whose message sounds like the gospel.
-- Scripture presents a world full of spiritual agents influencing it. *(Transcript gap, about 19:30–31:40.)*
-- **Marks of false prophets** (signs 1–3 lost in the gap; 3 and 4 are later summarized as their *worldly origin* and *worldly message*):
-  - Popularity: "Are they cheering because the message exalts Christ? Or because it flatters the world?"
-  - *Fourth: they do not submit to apostolic truth* (31:42). They "unhitch themselves from the Old Testament" and preach what is "more palatable to the consumer" instead of, say, an almost four-year series in Deuteronomy. True teachers gladly bow to Scripture; false ones claim new revelations, special exemptions or experiences. Interpret hard passages by the clear ones, which are far more numerous.
-  - *Fifth: they operate by the spirit of antichrist* (33:55), a real power opposing Christ since the serpent in Eden and opposing the new covenant since the apostles.
+- The Puritan Thomas Goodwin is introduced, but the quotation is lost (a phone interrupts). The greatest danger in the American church is often not open opposition (at the abortion mills or in street evangelism) but deception from within whose message sounds like the gospel.
+- **The unseen realm** (19:39): Scripture presents a world full of spiritual agents influencing doctrine and belief, but never outside God's control. Psalm 82: God judges in the divine council among the lowercase-g "gods" (*elohim*) who abused their power over the nations (cf. Deut 32:8). Stephen Charnock: "All the devils in hell cannot move without God's permission."
+- **The rule of testing (vv. 2–3)** (21:27): every spirit that confesses Jesus Christ come in the flesh is from God. "Christ is not Jesus's last name"; it is His title, Yahweh's Anointed.
+  - The test is not experience, credentials ("the MDiv … the PhD"), power or sincerity. A believer who says "the Lord told me" is not necessarily demonic: be gentle, but "the canon is closed."
+  - Study Christology for your own life, not as "heresy hunting." The 1689 Confession is under Scripture, which is the rule of faith, life and obedience.
+  - John Owen: "The principal design of Satan is to overthrow the person of Christ," in His humanity or His divinity.
+  - Christ is fully God and fully man, two natures in one person, unmixed: "Jesus doesn't get to turn on the God sometimes" (1 Cor 12:3). You cannot say Jesus made a mistake.
+  - False prophets redefine, diminish or replace Jesus. Calvin: "Whatever is taken from Christ is taken from God."
+- **Five marks of false prophets** (27:23):
+  1. *They do not confess that Jesus Christ has come in the flesh.* They deny His full deity, true humanity or real incarnation in history. True prophets "always exalt the incarnate Christ as the God-man." Christ is not "some kind of handyman."
+  2. *They speak from the world, not from God* (29:53). Their message fits what the world already wants: "seeker sensitive" churches opening with "a Katy Perry song," or movie sermon series. Be on guard against a message that "flatters sin, promotes self, ignores God's holiness."
+  3. *The world listens to them* (31:02). When crowds and celebrities cheer, ask whether the message exalts Christ or flatters the world. With a postmillennial hope, good teachers may also become popular as the world is saved, so "examine the message."
+  4. *They do not submit to apostolic truth* (31:42). They "unhitch themselves from the Old Testament" and preach what is "more palatable to the consumer" instead of, say, an almost four-year series in Deuteronomy. True teachers gladly bow to Scripture; false ones claim new revelations, special exemptions or experiences. Interpret hard passages by the clear ones, which are far more numerous.
+  5. *They operate by the spirit of antichrist* (33:55), a real power opposing Christ since the serpent in Eden and opposing the new covenant since the apostles.
 - Illustration (34:58): a first-century church of 120 might share part of the Old Testament and one copy of Mark. A visitor says "I'm from Paul" and teaches that Jesus only appeared in the flesh, so renounce marriage, give away your wealth and live alone in the desert. Test the spirits: it doesn't align with Jesus' teaching.
 - Courage: the Spirit in every Christian is "infinitely stronger than … any and all demonic power put together." Don't fear that an Ivy League professor or evolution has disproved the Bible or the six literal days of creation; "what they believe is crazier: that everything we see came from nothing."
 
@@ -67,7 +73,17 @@ On Palm Sunday, the preacher sets the text beside the crowd that sang "Hosanna" 
 - Thomas Goodwin: "Truth is not only seen by the light of the mind, but loved by the bent of the heart."
 - The test is not signs, wonders or feelings. The apostles' signs (even Paul's handkerchiefs, Acts 19:11–12) confirmed their authority; the Scriptures they wrote have been preserved by the Spirit and by faithful men and women.
 - John Owen: "If private revelations agree not with Scripture, they are to be rejected as delusions." Those influenced aren't necessarily unbelievers, but the world pushes its message through advertising, shows and social media.
-- Self-test: do you submit to Scripture or resist it? "Your response to Scripture reveals your spiritual state." Pray Psalm 119:11 and "find me out, God." *(Transcript ends at about 50:00.)*
+- Self-test: do you submit to Scripture or resist it? "Your response to Scripture reveals your spiritual state." When the word exposes sin, answer "Yes, Lord." Don't listen to, or "send money" to, televangelists who contradict it.
+
+**Applications** (50:08)
+1. *Live aware of the unseen war.* Satan is one being and cannot tempt the whole world, but his minions and the powers over the nations, conquered at the cross, still fight. Don't give yourself to temptation or idleness.
+2. *Anchor yourself in Christ*, the center of truth, who promised the Spirit would guide the apostles into all truth (John 16:13).
+3. *Trust the indwelling Spirit.* "Don't treat it like a battery … It is not a thing. [He is a] person," the down payment of salvation. "They can kill my body, and it will be resurrected."
+4. *Submit to Scripture fully*: the 1689 Confession 1.10, Scripture "the supreme judge, by which all controversies of religion are to be determined … and private spirits, are to be examined." "If it does not line up with Scripture, it is not from God."
+5. *Walk carefully and humbly*: submit every area of life (politics, family, work) to Christ. "The more you try to put up walls … the more antichrist gets to speak to you."
+
+*Conclusion* (54:45)
+- "You live between two voices." Test all things and hold fast to Christ: "Christ be your center, Scripture be your rule, and the Spirit be your guide."
 
 ## Key applications
 
@@ -83,10 +99,18 @@ On Palm Sunday, the preacher sets the text beside the crowd that sang "Hosanna" 
 | Source | What was cited | Time |
 |---|---|---|
 | John Calvin | "There is no danger more pernicious than when Satan transforms himself into an angel of light" | 08:54 |
-| Thomas Goodwin | Quotation lost in the transcript | 17:25 |
+| Thomas Goodwin | Introduced, but the quotation is lost (phone interruption) | 17:25 |
+| Psalm 82 and the divine council | Lowercase-g *elohim* over the nations, under God's judgment | 19:39 |
+| Stephen Charnock (transcribed "Carnock") | "All the devils in hell cannot move without God's permission" | 21:27 |
+| 1689 Confession ("chapter 2" as said) | Scripture as the rule of faith above the confession; the relevant wording is in 1.1 | 24:42 |
+| John Owen | "The principal design of Satan is to overthrow the person of Christ" | 24:42 |
+| John Calvin | "Whatever is taken from Christ is taken from God" | 27:23 |
+| "Seeker sensitive" churches; Katy Perry; movie sermon series | Examples of messages that sound like the world | 29:53 |
+| Postmillennialism | The preacher's hope that good teachers will become popular as the world is saved | 31:02 |
+| 2nd London Baptist Confession 1.10 | Scripture "the supreme judge … in whose sentence we are to rest" (verified) | 53:28 |
 | Thomas Goodwin | "Truth is not only seen by the light of the mind, but loved by the bent of the heart" | 46:31 |
 | Martin Luther | "What the world praises, God condemns, and what God praises, the world despises" | 43:26 |
-| John Owen | "If private revelations agree not with Scripture, they are to be rejected as delusions" ("semi-quoted this earlier," in the gap) | 47:32 |
+| John Owen | "If private revelations agree not with Scripture, they are to be rejected as delusions" | 47:32 |
 | Darwin; the Enlightenment | Materialism that denies the unseen realm | 12:05 |
 | Pentecostals | The opposite ditch: everything is spiritual; "a word from the Lord" | 12:05, 14:16 |
 | Proto-Gnostics; Judaizers | Candidates for the antichrists | 15:20 |
@@ -115,4 +139,12 @@ On Palm Sunday, the preacher sets the text beside the crowd that sang "Hosanna" 
 | Luke 23:34 | "Father, forgive them" | 43:26 |
 | Galatians 3:28; Colossians 3:11 | Neither Jew nor Greek, slave nor barbarian | 45:30 |
 | Acts 19:11–12 | Paul's handkerchiefs healed people | 46:31 |
-| Psalm 119:11 | "I have stored up your word in my heart" | 49:34 |
+| Psalm 82:1–2 | God judges among the "gods" | 19:39 |
+| Deuteronomy 32:8 | The nations divided (said as "Psalm 32") | 19:39 |
+| 1 Corinthians 12:3 | No one can say "Jesus is Lord" except in the Spirit | 25:55 |
+| Galatians 4:4 | The fullness of time | 28:47 |
+| John 15:19 | The world loves its own | 30:07 |
+| Psalm 119:11 | "I have stored up your word in my heart" | 48:55 |
+| John 16:13 | The Spirit will guide you into all truth | 51:11 |
+| Ephesians 1:14 | The Spirit as guarantee | 52:16 |
+| Matthew 10:28 | They can kill the body | 52:16 |
