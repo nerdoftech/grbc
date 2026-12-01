@@ -95,7 +95,7 @@ The Poole quotation was not checked against a source (Poole is not in the librar
 | 2 Kings 25 | Jerusalem and the temple destroyed | 18:30 |
 | Ezra 1:1–4; 3–6; 6:15 | Cyrus's decree; the temple rebuilt | 19:35 |
 | Zechariah 1:3–4 | Return to me | 21:05 |
-| Zechariah 3; 3:8–9 | Joshua cleansed; the Branch; iniquity removed in one day | 23:16, 31:24 |
+| Zechariah 3; 3:8–9 | Joshua cleansed; the Branch; iniquity removed in one day | 23:16, 30:23 |
 | Zechariah 7:3, 11–14 | The delegation's question; diamond-hard hearts | 23:16, 45:59 |
 | Leviticus 10:3 | God sanctified among those who draw near (alluded) | 30:23 |
 | Isaiah 48:11 | For my own sake I do it | 30:23, 57:02 |
