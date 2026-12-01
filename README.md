@@ -27,9 +27,9 @@ the Monday after, and both are listed at the top of each report.
 |---|---|---|---|
 | [2026-01-04](sermons/2026-01-04/report.md) | The Christian Economy | Dusty | Ephesians 6:5–9 |
 | [2026-01-11](sermons/2026-01-11/report.md) | The Christian War | Todd | Ephesians 6:10–20 |
-| 2026-01-18 | _(report pending)_ | | |
-| 2026-02-01 | _(report pending)_ | | |
-| 2026-02-08 | _(report pending)_ | | |
+| [2026-01-18](sermons/2026-01-18/report.md) | News From the Front | Josh | Ephesians 6:21–24 |
+| [2026-02-01](sermons/2026-02-01/report.md) | Go Therefore, to Norman and Make Disciples | Not named in the recording | Matthew 28:18–20 |
+| [2026-02-08](sermons/2026-02-08/report.md) | Fellowship with the Word of Life | Todd | 1 John 1:1–4 |
 | 2026-02-15 | _(report pending)_ | | |
 | 2026-02-22 | _(report pending)_ | | |
 | 2026-03-01 | _(report pending)_ | | |
