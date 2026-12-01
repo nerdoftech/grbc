@@ -1,2 +1,39 @@
-# grbc
-Sermons from GRBC
+# GRBC sermons
+
+Sermons from Grace Reformed Baptist Church (Elgin), taken from the church's
+YouTube channel, <https://www.youtube.com/@grbcelgin>, transcribed with Whisper
+and written up as study reports.
+
+## Layout
+
+```
+sermons/
+  2026-01-04/            the Lord's Day the sermon was preached
+    report.md            summary, outline, applications, sources, Scripture table
+    transcript.md        readable transcript with [mm:ss] timestamps
+    transcript.srt       raw Whisper subtitles
+tools/
+  srt_to_md.py           .srt -> transcript.md (drops Whisper repetition loops)
+  build_folders.py       builds sermons/<date>/ from the Mac's transcripts/
+voiceid.py               groups sermons by the preacher's voice
+```
+
+Folder dates are the Sunday of the service. YouTube's upload date is usually
+the Monday after, and both are listed at the top of each report.
+
+## Index
+
+| Date | Title | Preacher | Text |
+|---|---|---|---|
+| [2026-01-04](sermons/2026-01-04/report.md) | The Christian Economy | Dusty | Ephesians 6:5–9 |
+| [2026-01-11](sermons/2026-01-11/report.md) | The Christian War | Todd | Ephesians 6:10–20 |
+| 2026-01-18 | _(report pending)_ | | |
+| 2026-02-01 | _(report pending)_ | | |
+| 2026-02-08 | _(report pending)_ | | |
+| 2026-02-15 | _(report pending)_ | | |
+| 2026-02-22 | _(report pending)_ | | |
+| 2026-03-01 | _(report pending)_ | | |
+| 2026-03-08 | _(report pending)_ | | |
+| 2026-03-15 | _(report pending)_ | | |
+| 2026-03-22 | _(report pending)_ | | |
+| 2026-03-29 | _(report pending)_ | | |
