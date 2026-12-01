@@ -10,13 +10,19 @@
 | **Video** | <https://www.youtube.com/watch?v=p8ud7r_9R9Q> |
 | **Transcript** | [transcript.md](transcript.md) · [transcript.srt](transcript.srt) |
 
-> **Transcript gaps.** Whisper lost several stretches of this recording: the Scripture reading (about 01:10–10:50), part of the "condemnation" point (about 21:10–22:58), part of the exposition of v. 12 (about 36:30), and the end of the sermon (about 58:50–1:03:45). The outline below is reconstructed from what survived.
-
 ## Summary
 
 Coming at the end of Paul's household instructions, "Finally, be strong in the Lord" describes the normal Christian life as warfare. The preacher divides the text into three parts: the battle parameters (vv. 10–13), the armament (vv. 14–18a) and the battle goal (vv. 18b–20). Strength is the Lord's, not ours, which rules out both self-strength and passivity. He pairs each piece of armor with a "scheme" of the devil it answers: doubt, condemnation, division, unbelief, agnosticism and neglect. Six is deliberately "incomplete," because the list is completed by prayer, which binds the armor together. The goal is standing firm and praying for all the saints and for bold gospel proclamation, as Paul did even in chains.
 
 ## Outline
+
+*Introduction* (01:29)
+- "The Christian war," and "no, I don't mean the crusades, for my Theo bros back there." The war has raged since Eden, older than Islam or the Great Wall.
+- Like a general's speech before battle ("some of them may have been redubbed with Dusty's face"), but God's word is infinitely greater. You and I are "simply the company that has been called to this front."
+- New believers feel the battle; seasoned saints have seen it from the world, friends, family and inside churches. The war is for the soul and mind. Satan "is much more theologically trained than you or I," though he doesn't apply Scripture rightly.
+- **Main idea:** "In the normal course of the Christian life, you must stand dressed for battle." (Shane had suggested "nakedness before our enemy" as a theme.)
+- Not "K-pop demon hunters": the call is to stand. Following the Ephesians sermons by Aaron and Dusty on marriage, family and economy, Satan attacks ordinary Christian homes and businesses. "Spiritual warfare is not for the special forces of Christianity. It attacks housewives and ordinary folks."
+- Reading of Ephesians 6:10–20 (08:21).
 
 **I. The battle parameters (vv. 10–13)** (10:50)
 
@@ -56,6 +62,11 @@ Coming at the end of Paul's household instructions, "Finally, be strong in the L
 - *Supplication for all the saints* is specific, fervent pleading. Share your needs so others can pray specifically, but without "prayer gossip."
 - Pray for bold proclamation: Paul as "an ambassador in chains." The Praetorian guard heard the gospel. Faithful men down the centuries took up the armor, which is why we are here. "Will it fail with this generation? Heaven forbid."
 
+*Conclusion* (58:52)
+- "I will not snatch victory and give it to defeat because I think I'm weak." Stand in His strength, and if you need encouragement, tell a brother or sister.
+- "Do you trust that the Lord's provision for you in His word, in the family He's given you, in this church is enough?" (2 Tim 1:12.)
+- Rise early, watch late, and pray for elders, deacons, members, the suffering church and "the remnant that is yet to be saved."
+
 ## Key applications
 
 - Neither grade yourself by a checklist nor excuse yourself with passivity; draw on Christ's strength.
@@ -76,6 +87,8 @@ Coming at the end of Paul's household instructions, "Finally, be strong in the L
 | Hymn/song lyric | "The devil singing over me that age-old song … he's forgotten the refrain: Jesus saves" | 24:11 |
 | Roman military | Belt, hobnailed sandals, shield bearing unit identity, *testudo* formation | 18:56, 28:34, 46:54 |
 | Greek term | *methodeia* ("schemes") as the root of "method" | 17:53 |
+| Pop culture | Battle speeches in films; *K-pop Demon Hunters* ("you've been saved from that pop culture mess") | 02:44, 06:55 |
+| People | Dusty, Shane and Aaron (earlier Ephesians sermons and suggestions) | 02:44, 05:46, 06:55 |
 
 ## Other Scripture referenced
 
