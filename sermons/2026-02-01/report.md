@@ -132,4 +132,4 @@ The Great Commission is "sandwiched" between Christ's total authority (v. 18) an
 | Psalm 90:17 | "Establish the work of their hands" | 39:47 |
 | Mark 9:24 | "I believe; help my unbelief" | 40:50 |
 
-**Other service readings** (not part of the sermon): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); Ephesians 5:1–2 (offering prayer).
+**Other service readings** (not part of the sermon, and cut from the transcript): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); Ephesians 5:1–2 (offering prayer).

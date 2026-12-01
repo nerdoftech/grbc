@@ -109,4 +109,4 @@ The opening of a new series. 1 John has no greeting; like John 1 it opens with t
 | Psalm 30:5 | Joy comes in the morning | 47:51 |
 | Philippians 1:6 | He who began a good work will complete it | 47:51 |
 
-**Other service readings** (not part of the sermon): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); 1 Corinthians 11:23–29 and Romans 15:1–9 (Lord's Supper); 1 John 1:8–9 and Psalm 51:10–12 (confession); Hebrews 12:1–2 (pastoral prayer); Romans 15:13 (benediction).
+**Other service readings** (not part of the sermon, and cut from the transcript): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); 1 Corinthians 11:23–29 and Romans 15:1–9 (Lord's Supper); 1 John 1:8–9 and Psalm 51:10–12 (confession); Hebrews 12:1–2 (pastoral prayer); Romans 15:13 (benediction).

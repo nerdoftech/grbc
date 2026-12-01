@@ -105,4 +105,4 @@
 | 1 Corinthians 15:52 | "In the twinkling of an eye" | 44:07 |
 | Luke 9:23 | Take up your cross daily | 45:14 |
 
-**Other service readings** (not part of the sermon): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); Psalm 58:6 and Micah 6:8 (pastoral prayer); 1 Corinthians 11:23–29, 1 John 1:8–9, Psalm 51:10–12 and Psalm 104:1–7, 31–34 (Lord's Supper).
+**Other service readings** (not part of the sermon, and cut from the transcript): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); Psalm 58:6 and Micah 6:8 (pastoral prayer); 1 Corinthians 11:23–29, 1 John 1:8–9, Psalm 51:10–12 and Psalm 104:1–7, 31–34 (Lord's Supper).

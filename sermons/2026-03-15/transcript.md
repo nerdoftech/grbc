@@ -1,7 +1,7 @@
 # Transcript: CHILDREN OD GOD OR CHILDREN OF THE DEVIL? 1John 2_28-3_10
 
 Source: <https://www.youtube.com/watch?v=JrpyAyuESgE>  
-Machine transcript (Whisper large-v3-turbo); expect some misheard words and names.
+Machine transcript (Whisper large-v3-turbo); expect some misheard words and names. Trimmed to the sermon; the rest of the service is left out.
 
 **[00:00]** Will you pray with me this morning? Heavenly Father, we come before you this morning in humility and worship. Lord, thank you for the grace you constantly provide for us and the special gift of us meeting as a church community on the Lord's Day. I now pray that as the word is preached by Pastor Dusty this morning, that your character and attributes are revealed to us. I pray that we would be attentive to your word, not only today, but as we go forth this week and proclaim your goodness in word and deed. We ask all of this in Christ's name. Amen. Well, it's wonderful to be with you this morning. I am so encouraged by this text and I pray that you will be as well. We are in 1 John 2, verses 28 through chapter 3, verse 10. And this begins our portion leading up to Resurrection Sunday. Some call it Easter, at least some. I've heard of it before.
 

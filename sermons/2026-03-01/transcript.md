@@ -1,7 +1,7 @@
 # Transcript: Overcoming the World in the Love of Christ
 
 Source: <https://www.youtube.com/watch?v=H83a_bfKpuQ>  
-Machine transcript (Whisper large-v3-turbo); expect some misheard words and names.
+Machine transcript (Whisper large-v3-turbo); expect some misheard words and names. Trimmed to the sermon; the rest of the service is left out.
 
 **[00:00]** Scripture, Christ, gospel, covenant, justification, sanctification, the apostle Paul, the 1689 Confession. We submit ourselves to your glorious authority, Lord, and ask for strength in that obedience. I pray for anyone here, Lord, who does not know you, that you call them to repentance and draw them near to you. I pray for conversion in our county, state, and nation, and ask that you make this land a land of people who love you, Lord. I ask that you be with Pastor Todd today, help him preach your word, faithfully shepherd the flock, and call any nonbelievers to flee sin today and to cling to Christ. Our wisdom can only come from you, Lord. We confess that we need your spirit for the preaching and receiving of your glorious word and for our duty to faithfully obey.
 

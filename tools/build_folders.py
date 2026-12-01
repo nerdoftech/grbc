@@ -31,6 +31,7 @@ for f in sorted(os.listdir(os.path.join(src, "transcripts"))):
     os.makedirs(folder, exist_ok=True)
     srt = os.path.join(folder, "transcript.srt")
     shutil.copyfile(os.path.join(src, "transcripts", f), srt)
+    subprocess.run([sys.executable, os.path.join(repo, "tools", "trim_sermon.py"), folder], check=True)
     url = links.get(vid, f"https://www.youtube.com/watch?v={vid}")
     title = title.replace("？", "?").replace("：", ":")
     md = subprocess.run([sys.executable, os.path.join(repo, "tools", "srt_to_md.py"),

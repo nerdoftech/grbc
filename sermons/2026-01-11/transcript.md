@@ -1,7 +1,7 @@
 # Transcript: The Christian War
 
 Source: <https://www.youtube.com/watch?v=p8ud7r_9R9Q>  
-Machine transcript (Whisper large-v3-turbo); expect some misheard words and names.
+Machine transcript (Whisper large-v3-turbo); expect some misheard words and names. Trimmed to the sermon; the rest of the service is left out.
 
 **[00:00]** Would you pray with me? Father in heaven, we come to you through our Lord Jesus, and by the Holy Spirit, we ask that you would calm our hearts and our minds this morning as we prepare to receive your word preached. Father, we praise you for the forgiveness of our sins and the new life that we have in Jesus. Holy Spirit, please protect us this morning from distraction. Please give understanding to your word. Help us to write it on our hearts and to faithfully and joyfully obey what you have commanded. Father, we ask that you would be with Todd this morning as he preaches. Keep him faithful to your word. Protect him from error. As he preaches your word, I pray that your saints would be edified, comforted, and convicted where we need it, Lord. Father, if there is anyone in this room that does not know you, I pray that you would soften their hearts this morning. Open their eyes to see that they are a sinner in desperate need of a Savior. Lord, that you would cause them to repent and believe today. Father, we ask that you would save our children.
 

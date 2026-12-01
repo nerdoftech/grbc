@@ -1,7 +1,7 @@
 # Transcript: Test the Spirits: Christ or Antichrist in a World of Deception
 
 Source: <https://www.youtube.com/watch?v=lxCAF97w4dM>  
-Machine transcript (Whisper large-v3-turbo); expect some misheard words and names.
+Machine transcript (Whisper large-v3-turbo); expect some misheard words and names. Trimmed to the sermon; the rest of the service is left out.
 
 **[00:00]** Preached. Heavenly Father, we love you and thank you for another beautiful day as we prepare for this coming Easter Sunday to celebrate you and your gift for us on the cross that day, Lord. So, Lord, we ask that you give Todd the words and the wisdom to instruct us on our text today, Lord, that we would learn to test the spirits as there have been and will continue to be many false prophets in this world, Lord. So give us discernment. Give us wisdom. Keep our attention amidst many distractions, Lord. We love you. We thank you, Jesus, for your love for us. And we ask this all in your beautiful name. Amen. Good morning. Turn with me to 1 John chapter 4.
 

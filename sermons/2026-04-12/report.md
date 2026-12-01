@@ -122,4 +122,4 @@ Faith is not "hopeful optimism" or "believing something enough." It is trust in 
 | Romans 3:19 | Every mouth stopped | 50:33 |
 | John 10:28–29 | No one can snatch them out of the Father's hand (alluded) | 53:05 |
 
-**Other service readings** (not part of the sermon): 2 Corinthians 9:6–9 (offering); Psalm 90:12, 16–17 (covenant statement); Hebrews 12:1–7 (offering); Matthew 7:9 and Colossians 2:14 (pastoral prayer, which prayed for evangelism, children's salvation, older saints, marriages, expectant mothers, finances and the sick); 1 Corinthians 11:23–29, 1 John 1:8–9 and Psalm 51:10–12 (Lord's Supper); Revelation 1:4–8 (assurance); Matthew 11:25–30 (charge and blessing).
+**Other service readings** (not part of the sermon, and cut from the transcript): 2 Corinthians 9:6–9 (offering); Psalm 90:12, 16–17 (covenant statement); Hebrews 12:1–7 (offering); Matthew 7:9 and Colossians 2:14 (pastoral prayer, which prayed for evangelism, children's salvation, older saints, marriages, expectant mothers, finances and the sick); 1 Corinthians 11:23–29, 1 John 1:8–9 and Psalm 51:10–12 (Lord's Supper); Revelation 1:4–8 (assurance); Matthew 11:25–30 (charge and blessing).

@@ -117,4 +117,4 @@ Love for the brethren is the telling mark of the Christian: not "my theological 
 | 1 John 1:9 | If we confess our sins | 51:35 |
 | Ephesians 5:25 | Love your wives as Christ loved the church | 53:40 |
 
-**Other service readings** (not part of the sermon): Matthew 6:19–24 (offering); Matthew 7:9–10 (pastoral prayer, which also prayed for Elgin, Fletcher, Sterling, Cyril, Lawton and Medicine Park); corporate confession of sin from 1 John 1:8–9.
+**Other service readings** (not part of the sermon, and cut from the transcript): Matthew 6:19–24 (offering); Matthew 7:9–10 (pastoral prayer, which also prayed for Elgin, Fletcher, Sterling, Cyril, Lawton and Medicine Park); corporate confession of sin from 1 John 1:8–9.

@@ -110,4 +110,4 @@ Paul's closing lines about sending Tychicus are "news from the front" from a bro
 | John 17:3 | This is eternal life, to know God | 46:06 |
 | Matthew 13:44–46 | Sell all you have to gain Christ (alluded) | 46:06 |
 
-**Other service readings** (not part of the sermon): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); 1 Corinthians 11:23–29, Romans 5:6–11 and 2 Timothy 4:1–7 (Lord's Supper); 1 John 1:8–9, Psalm 51:10–12 and Isaiah 1:18 (confession); Colossians 1:9–14 (charge).
+**Other service readings** (not part of the sermon, and cut from the transcript): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); 1 Corinthians 11:23–29, Romans 5:6–11 and 2 Timothy 4:1–7 (Lord's Supper); 1 John 1:8–9, Psalm 51:10–12 and Isaiah 1:18 (confession); Colossians 1:9–14 (charge).

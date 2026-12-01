@@ -107,4 +107,4 @@ A text "wrongly understood so often" that "whole denominations are built on a mi
 | Matthew 10:30 | The hairs of your head numbered | about 1:09:00 |
 | Hebrews 3:7–8, 15 | Today, if you hear His voice | 1:12:06 |
 
-**Other service readings** (not part of the sermon): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); 1 Corinthians 11:23–29, 1 John 1:8–9, Psalm 51:10–12 and Isaiah 61:1–6 (Lord's Supper); Romans 8:28–30, 38–39 and Philippians 1:6 (charge).
+**Other service readings** (not part of the sermon, and cut from the transcript): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); 1 Corinthians 11:23–29, 1 John 1:8–9, Psalm 51:10–12 and Isaiah 61:1–6 (Lord's Supper); Romans 8:28–30, 38–39 and Philippians 1:6 (charge).

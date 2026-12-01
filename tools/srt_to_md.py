@@ -41,7 +41,8 @@ def stamp(t):
 
 out = [f"# Transcript: {title}", "",
        f"Source: <{url}>  ", "Machine transcript (Whisper large-v3-turbo); "
-       "expect some misheard words and names.", ""]
+       "expect some misheard words and names. Trimmed to the sermon; "
+       "the rest of the service is left out.", ""]
 para, start = [], None
 for t, text in clean:
     if start is None:

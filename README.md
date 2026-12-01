@@ -10,11 +10,13 @@ and written up as study reports.
 sermons/
   2026-01-04/            the Lord's Day the sermon was preached
     report.md            summary, outline, applications, sources, Scripture table
-    transcript.md        readable transcript with [mm:ss] timestamps
-    transcript.srt       raw Whisper subtitles
+    transcript.md        readable transcript with [mm:ss] timestamps (sermon only)
+    transcript.srt       Whisper subtitles, cut at the end of the sermon
 tools/
   srt_to_md.py           .srt -> transcript.md (drops Whisper repetition loops)
   build_folders.py       builds sermons/<date>/ from the Mac's transcripts/
+  trim_sermon.py         cuts a transcript where the sermon ends (offering, Supper etc. dropped)
+  sermon_cuts.tsv        per-date phrase that starts the post-sermon part of the service
 voiceid.py               groups sermons by the preacher's voice
 ```
 

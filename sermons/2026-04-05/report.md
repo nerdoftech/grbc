@@ -10,7 +10,7 @@
 | **Video** | <https://www.youtube.com/watch?v=aIIczdC4euY> |
 | **Transcript** | [transcript.md](transcript.md) · [transcript.srt](transcript.srt) |
 
-> Complete transcript, including the offering, Lord's Supper and charge (made with the fixed Whisper settings).
+> Complete sermon transcript (made with the fixed Whisper settings).
 
 ## Summary
 
@@ -118,4 +118,4 @@ Everyone wants to talk about love, "but no one wants to let God define love." Th
 | John 19:30 | "It is finished" | 54:55 |
 | Acts 16:31 | Believe in the Lord Jesus and you will be saved | 1:01:44 |
 
-**Other service readings** (not part of the sermon): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); 1 Corinthians 11:27–29, 1 John 1:8–9 and Psalm 51:10–12 (Lord's Supper); Isaiah 66:1–2, 4–5, 10–13 (assurance of pardon); John 20:19–23 (charge and blessing). The pastoral prayer asked for revival in the country and for pulpits preaching the resurrection that morning.
+**Other service readings** (not part of the sermon, and cut from the transcript): 2 Corinthians 9:6–9 and 8:1–9 (offering); Psalm 90:12, 16–17 (covenant statement); 1 Corinthians 11:27–29, 1 John 1:8–9 and Psalm 51:10–12 (Lord's Supper); Isaiah 66:1–2, 4–5, 10–13 (assurance of pardon); John 20:19–23 (charge and blessing). The pastoral prayer asked for revival in the country and for pulpits preaching the resurrection that morning.

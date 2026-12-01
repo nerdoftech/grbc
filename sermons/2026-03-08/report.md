@@ -118,4 +118,4 @@
 | Romans 8:38–39 | Nothing can separate me from Him | 53:11 |
 | Genesis 3:15; Deuteronomy 18:15; Psalm 110:4 | Christ the seed, prophet, priest, king | 53:11 |
 
-**Other service readings** (not part of the sermon): Psalm 90:12, 16–17 (covenant statement); Mark 10:23–31 (offering); Psalm 2:12, Proverbs 14:34, Colossians 3:23, 1 Corinthians 15:58, Psalm 127:1 and Jude 3 (pastoral prayer); 1 Corinthians 11:23–29, Romans 5:6–11, 1 John 1:8–9 and Psalm 51:10–12 (Lord's Supper); John 14:25–31 (charge).
+**Other service readings** (not part of the sermon, and cut from the transcript): Psalm 90:12, 16–17 (covenant statement); Mark 10:23–31 (offering); Psalm 2:12, Proverbs 14:34, Colossians 3:23, 1 Corinthians 15:58, Psalm 127:1 and Jude 3 (pastoral prayer); 1 Corinthians 11:23–29, Romans 5:6–11, 1 John 1:8–9 and Psalm 51:10–12 (Lord's Supper); John 14:25–31 (charge).

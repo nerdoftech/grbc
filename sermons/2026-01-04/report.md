@@ -129,4 +129,4 @@ Paul applies the fifth commandment, honoring rightful authority, to the economic
 | Job 31:13–15 | Did not He who made me make my servant? | 56:16 |
 | Psalm 90:17 | "Establish the work of our hands" | 1:03:01 |
 
-**Other service readings** (not part of the sermon): 2 Corinthians 9:6–10 and 8:1–9 (offering); Psalm 90:12, 16–17 (offering covenant statement); 1 Corinthians 11:23–29 and Romans 5:6–11 (Lord's Supper); Psalm 51:10, 12 and 1 John 1:8–9 (confession); Psalm 110:1–4 (communion); Philippians 2:12–16 (charge and benediction).
+**Other service readings** (not part of the sermon, and cut from the transcript): 2 Corinthians 9:6–10 and 8:1–9 (offering); Psalm 90:12, 16–17 (offering covenant statement); 1 Corinthians 11:23–29 and Romans 5:6–11 (Lord's Supper); Psalm 51:10, 12 and 1 John 1:8–9 (confession); Psalm 110:1–4 (communion); Philippians 2:12–16 (charge and benediction).

@@ -104,4 +104,4 @@ Coming at the end of Paul's household instructions, "Finally, be strong in the L
 | Philippians 1:13 | The Praetorian guard hears the gospel through Paul's chains | 57:43 |
 | 2 Timothy 2:2 | Faithful men able to teach others also | 57:43 |
 
-**Other service readings** (not part of the sermon): Psalm 90:12, 16–17 (offering covenant statement); 2 Corinthians 8:1–9 (offering); Matthew 6:28–30 (in the pastoral prayer); 1 Corinthians 11:27–29 (Lord's Supper).
+**Other service readings** (not part of the sermon, and cut from the transcript): Psalm 90:12, 16–17 (offering covenant statement); 2 Corinthians 8:1–9 (offering); Matthew 6:28–30 (in the pastoral prayer); 1 Corinthians 11:27–29 (Lord's Supper).
