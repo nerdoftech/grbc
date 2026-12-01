@@ -3,9 +3,7 @@
 Source: <https://www.youtube.com/watch?v=p8ud7r_9R9Q>  
 Machine transcript (Whisper large-v3-turbo); expect some misheard words and names. Trimmed to the sermon; the rest of the service is left out.
 
-**[00:00]** Would you pray with me? Father in heaven, we come to you through our Lord Jesus, and by the Holy Spirit, we ask that you would calm our hearts and our minds this morning as we prepare to receive your word preached. Father, we praise you for the forgiveness of our sins and the new life that we have in Jesus. Holy Spirit, please protect us this morning from distraction. Please give understanding to your word. Help us to write it on our hearts and to faithfully and joyfully obey what you have commanded. Father, we ask that you would be with Todd this morning as he preaches. Keep him faithful to your word. Protect him from error. As he preaches your word, I pray that your saints would be edified, comforted, and convicted where we need it, Lord. Father, if there is anyone in this room that does not know you, I pray that you would soften their hearts this morning. Open their eyes to see that they are a sinner in desperate need of a Savior. Lord, that you would cause them to repent and believe today. Father, we ask that you would save our children.
-
-**[01:07]** Lord, help us to lead them in your ways. Please draw them close to you. We thank you for your mercy and your grace. We thank you for your kindness you give us through the saints. May we glorify you this morning in worship and in every moment of our lives. In Jesus' name, amen. Amen. Good morning. Turn in your Bibles to Ephesians chapter 6. Ephesians chapter 6 will be in verses 10 through 20 this morning as we come near the end of Ephesians. Ephesians chapter 6. Ephesians chapter 7.
+**[01:29]** Good morning. Turn in your Bibles to Ephesians chapter 6. Ephesians chapter 6 will be in verses 10 through 20 this morning as we come near the end of Ephesians. Ephesians chapter 6. Ephesians chapter 7.
 
 **[05:48]** Ephesians chapter 8. Ephesians chapter 9. Ephesians chapter 10.
 
@@ -117,4 +115,4 @@ Machine transcript (Whisper large-v3-turbo); expect some misheard words and name
 
 **[1:13:54]** Don't wait. Do it while it's cold today. Don't push away from the table. If you're not able to reconcile with someone now, then commit to the Lord that you will do it immediately following gathered worship. Let's take a moment in silent prayer and examination as the men come. Thank you. Amen.
 
-_1697 repeated machine-transcription lines removed._
+_1696 repeated machine-transcription lines removed._

@@ -1,11 +1,16 @@
-# date	text where the sermon portion ends (regex, case-insensitive); everything from here on is cut
-2026-01-04	We thank the Lord for his word this morning
-2026-01-18	(thank the Lord\s+)+for his word this morning that in every season
-2026-02-01	It was this morning, when I opened
-2026-02-08	Thank you, brother, for faithfully preaching
-2026-02-15	Thank you for faithfully preaching
-2026-02-22	thank you brother we do look
-2026-03-08	Thank you,? brother
-2026-03-22	Thank you, brother, for faithfully preaching the word
-2026-04-05	We turn now in this love to our offering
-2026-04-12	thank you brother we now come to a time of our offering
+# date	start phrase (regex; text before it is cut)	end phrase (regex; it and everything after is cut)
+# Leave a column empty to keep that end. Cut where another man prays for the preacher, or at the offering/Supper.
+2026-01-04	Well, it's good to be with you all this morning	We thank the Lord for his word this morning
+2026-01-11	Good morning\. Turn in your Bibles to Ephesians	
+2026-01-18		(thank the Lord\s+)+for his word this morning that in every season
+2026-02-01		It was this morning, when I opened
+2026-02-08	Good morning\. We begin our new series	Thank you, brother, for faithfully preaching
+2026-02-15	Good morning\. Turn with me to 1 John	Thank you for faithfully preaching
+2026-02-22	All right, we are in 1 John 2	thank you brother we do look
+2026-03-01	Good morning\. Turn with me to 1 John	
+2026-03-08		Thank you,? brother
+2026-03-15	Well, it's wonderful to be with you	
+2026-03-22		Thank you, brother, for faithfully preaching the word
+2026-03-29	Good morning\. Turn with me to 1 John	
+2026-04-05	We're continuing in our series	We turn now in this love to our offering
+2026-04-12		thank you brother we now come to a time of our offering
