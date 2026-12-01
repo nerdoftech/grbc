@@ -33,7 +33,7 @@ the Monday after, and both are listed at the top of each report.
 | [2026-02-15](sermons/2026-02-15/report.md) | Fellowship in the Light | Pastor Todd | 1 John 1:5–2:2 |
 | [2026-02-22](sermons/2026-02-22/report.md) | How Do You Know That You Know Christ? | Dusty | 1 John 2:3–11 |
 | [2026-03-01](sermons/2026-03-01/report.md) | Overcoming the World in the Love of Christ | Pastor Todd | 1 John 2:12–17 |
-| 2026-03-08 | _(report pending)_ | | |
-| 2026-03-15 | _(report pending)_ | | |
-| 2026-03-22 | _(report pending)_ | | |
-| 2026-03-29 | _(report pending)_ | | |
+| [2026-03-08](sermons/2026-03-08/report.md) | Antichrist Versus Anointed: The Truth Is Confessed | Todd | 1 John 2:18–27 |
+| [2026-03-15](sermons/2026-03-15/report.md) | Children of God or Children of the Devil? | Pastor Dusty | 1 John 2:28–3:10 |
+| [2026-03-22](sermons/2026-03-22/report.md) | The Mark of Love: Christ's Life for You | Not named. Likely Todd | 1 John 3:11–24 |
+| [2026-03-29](sermons/2026-03-29/report.md) | Test the Spirits: Christ or Antichrist in a World of Deception | Todd | 1 John 4:1–6 |
