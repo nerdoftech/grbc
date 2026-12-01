@@ -1,0 +1,8 @@
+# audio and working files stay on the Mac
+audio/
+voices/
+*.m4a
+*.mp3
+done.txt
+.voiceid-cache.pt
+.DS_Store
