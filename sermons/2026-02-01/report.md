@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Date** | Lord's Day, February 1, 2026 (YouTube upload Feb 2) |
-| **Preacher** | Not named in the recording (an Elgin elder; style and phrasing closely match Dusty's Jan 4 sermon, unconfirmed) |
+| **Preacher** | Dusty (identified by voice; not named in the recording) |
 | **Text** | Matthew 28:18–20 |
 | **Series** | Stand-alone: commissioning sermon for the GRBC Norman church plant |
 | **Type** | Expository (occasional) |

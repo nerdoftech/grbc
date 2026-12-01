@@ -111,4 +111,4 @@ Machine transcript (Whisper large-v3-turbo); expect some misheard words and name
 
 **[57:19]** I pray that for our children. And those. Even this morning who have not believed. Father would you make it plain to them. This morning. Would you make us rejoice. In your goodness. To revealing that truth. To us. As you abide. In us. Let us abide in you. As you have first loved us. Let us love you. We pray these things. In Jesus name. Amen.
 
-_14 repeated machine-transcription lines removed._
+_13 repeated machine-transcription lines removed._

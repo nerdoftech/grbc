@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Date** | Lord's Day, March 22, 2026 (YouTube upload Mar 22 or 23) |
-| **Preacher** | Not named. Likely Todd (refers to "Dusty pointed us last week" at 30:07) |
+| **Preacher** | Todd (identified by voice; refers to "Dusty pointed us last week" at 30:07) |
 | **Text** | 1 John 3:11–24 |
 | **Series** | The Letters of John, sermon 7 (run-up to Resurrection Sunday) |
 | **Type** | Expository |

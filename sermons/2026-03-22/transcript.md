@@ -109,4 +109,4 @@ Machine transcript (Whisper large-v3-turbo); expect some misheard words and name
 
 **[56:58]** Where our heart condemns us, Father, you know. You are greater than our feelings. our heart. Father, forgive us where we have sinned. Forgive us where we have not loved as we should, but where we have turned away from Christ and his example. Lord, be with us. Christ, as you shine forth from your word, let us rejoice in gladness that this love has brought the dawn to us. And I pray that for those who it hasn't, that they would feel your conviction that they do not love, they do not even know your love. Father, and save them from our children all the way up. Father, we pray in the name of Jesus Christ. Amen.
 
-_31 repeated machine-transcription lines removed._
+_30 repeated machine-transcription lines removed._
