@@ -17,7 +17,8 @@ tools/
   build_folders.py       builds sermons/<date>/ from the Mac's transcripts/
   trim_sermon.py         trims a transcript to the preacher alone (opening prayer by others, music, offering, Supper dropped)
   sermon_cuts.tsv        per-date start and end phrases for the trim
-voiceid.py               groups sermons by the preacher's voice
+voiceid.py               identifies the preacher by voice (samples inside each sermon; learns voices from known_preachers.csv)
+known_preachers.csv      sermons where the preacher is named in the recording
 ```
 
 Folder dates are the Sunday of the service. YouTube's upload date is usually
