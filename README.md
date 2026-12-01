@@ -37,3 +37,5 @@ the Monday after, and both are listed at the top of each report.
 | [2026-03-15](sermons/2026-03-15/report.md) | Children of God or Children of the Devil? | Pastor Dusty | 1 John 2:28–3:10 |
 | [2026-03-22](sermons/2026-03-22/report.md) | The Mark of Love: Christ's Life for You | Not named. Likely Todd | 1 John 3:11–24 |
 | [2026-03-29](sermons/2026-03-29/report.md) | Test the Spirits: Christ or Antichrist in a World of Deception | Todd | 1 John 4:1–6 |
+| [2026-04-05](sermons/2026-04-05/report.md) | Loved by God, Loving One Another | Dusty | 1 John 4:7–21 |
+| [2026-04-12](sermons/2026-04-12/report.md) | The World Conquering Faith | Todd | 1 John 5:1–12 |
