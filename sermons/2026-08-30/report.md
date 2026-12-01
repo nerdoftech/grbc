@@ -5,7 +5,7 @@
 | **Date** | Lord's Day, August 30, 2026 (YouTube upload Aug 31) |
 | **Preacher** | Dusty (identified by voice) |
 | **Text** | Mark 4:35–5:1 |
-| **Series** | Stand-alone; preached after the death of a church member, David, husband of Shay |
+| **Series** | Stand-alone, between weeks 1 and 2 of the Identities series; preached after the death of a church member, David, husband of Shay |
 | **Type** | Pastoral, expository |
 | **Video** | <https://www.youtube.com/watch?v=jCEet1MIM5I> |
 | **Transcript** | [transcript.md](transcript.md) · [transcript.srt](transcript.srt) |
